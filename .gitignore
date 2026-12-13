@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven / Spring Boot
+target/
+*.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+
+# Frontend Build & Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+*.swp
